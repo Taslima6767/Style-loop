@@ -1,0 +1,110 @@
+[
+  {
+    "listingId": "SH-101",
+    "item": "Cargo pants, khaki",
+    "brand": "Dickies",
+    "price": 18,
+    "condition": "Good",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 8,
+    "emoji": "\ud83e\udde1",
+    "photo": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "listingId": "SH-102",
+    "item": "Leather jacket, black",
+    "brand": "Vintage",
+    "price": 45,
+    "condition": "Fair",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 22,
+    "emoji": "\ud83d\udda4",
+    "photo": "https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "listingId": "SH-103",
+    "item": "Baby tee, graphic print",
+    "brand": "Vintage band tee",
+    "price": 12,
+    "condition": "Good",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 5,
+    "emoji": "\ud83c\udfb8",
+    "photo": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "listingId": "SH-104",
+    "item": "Platform boots",
+    "brand": "Doc Martens",
+    "price": 60,
+    "condition": "Excellent",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 14,
+    "emoji": "\ud83e\udd7e",
+    "photo": "https://images.unsplash.com/photo-1542280756-74b2f55e73ab?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "listingId": "SH-105",
+    "item": "Slip dress, satin",
+    "brand": "Vintage",
+    "price": 22,
+    "condition": "Good",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 9,
+    "emoji": "\ud83e\ude71",
+    "photo": "https://images.unsplash.com/photo-1548883354-7622d03aca27?auto=format&fit=crop&w=800&q=80"  },
+  {
+    "listingId": "SH-106",
+    "item": "Oversized blazer, beige",
+    "brand": "The Real Real",
+    "price": 36,
+    "condition": "Excellent",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 11,
+    "emoji": "🧥",
+    "photo": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "listingId": "SH-107",
+    "item": "Straight-leg denim, blue",
+    "brand": "Levi's Vintage",
+    "price": 28,
+    "condition": "Good",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 7,
+    "emoji": "👖",
+    "photo": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "listingId": "SH-108",
+    "item": "Chunky knit cardigan, cream",
+    "brand": "Mango",
+    "price": 24,
+    "condition": "Good",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 6,
+    "emoji": "🧶",
+    "photo": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "listingId": "SH-109",
+    "item": "Mini skirt, plaid",
+    "brand": "Vintage",
+    "price": 16,
+    "condition": "Good",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 4,
+    "emoji": "🩷",
+    "photo": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "listingId": "SH-110",
+    "item": "Retro sneakers, white",
+    "brand": "Adidas",
+    "price": 34,
+    "condition": "Excellent",
+    "platform": "ThriftLoop",
+    "co2SavedKg": 10,
+    "emoji": "👟",
+    "photo": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=80"  }
+]
